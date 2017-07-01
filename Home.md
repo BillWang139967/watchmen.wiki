@@ -6,4 +6,5 @@ django 实践
 增加模板
 修改 urls.py
 ```
-[第一步 生成API接口](https://github.com/BillWang139967/watchmen/wiki/api)
+> * [第一步 生成API接口](https://github.com/BillWang139967/watchmen/wiki/api)
+> * [登陆到首页](https://github.com/BillWang139967/watchmen/wiki/login)
