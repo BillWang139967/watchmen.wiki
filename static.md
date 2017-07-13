@@ -30,3 +30,4 @@ from django.conf.urls.static import static
 if not settings.DEBUG:
     urlpatterns = urlpatterns + static(settings.STATIC_URL, document_root = settings.STATICFILES_DIRS)
 ```
+`ps` django 的DEBUG关闭后，默认不会加载static资源
