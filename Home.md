@@ -2,6 +2,7 @@ django 实践
 
 ## 学习笔记
 > * [static](https://github.com/BillWang139967/watchmen/wiki/static)
+> * [设置debug为False](https://github.com/BillWang139967/watchmen/wiki/debug)
 
 ## 开发实践
 **Django 的大致开发流程**
