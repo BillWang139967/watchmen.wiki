@@ -6,6 +6,16 @@ staticfiles的主要相关配置与分析(在settings.py中设置)
 * STATIC_URL：设置的static file的起始url，这个只是在template里边引用到，这个参数和MEDIA_URL的含义相同。
 * STATICFILES_DIRS：和TEMPLATE_DIRS的含义差不多，就是除了各个app的static目录以外还需要管理的静态文件设置，比如项目的公共文件差不多。这个变量是个元组
 
+**注:**STATICFILES_DIRS 元组里面不能包含STATIC_ROOT目录
+
+
+**个人理解:**
+
+> * STATICFILES_DIRS 是开发环境static资源目录，STATIC_ROOT 是生产环境static资源目录
+> * debug设置为ture时，直接启动django时会从STATICFILES_DIRS查找静态资源文件
+> * debug设置为false时，直接启动django时会从STATIC_ROOT 查找静态资源文件
+> * 无论debug设置ture or false ，uwsgi 和 gunicorn 启动时都会从 STATIC_ROOT 查找静态资源文件
+
 ## static 文件处理方法
 
 ### 修改setting.py
