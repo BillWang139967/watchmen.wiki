@@ -11,6 +11,8 @@ staticfiles的主要相关配置与分析(在settings.py中设置)
 
 **个人理解:**
 
+说到static，不能不说说Django开发环境和部署环境的区别，Django配置文件settings.py里的DEBUG变量就是主要的区别， DEBUG=True，说明是在开发环境（调试模式）下，DEBUG=False反之是在正式部署环境下使用。两者有很大的区别，比如缓存，出错信息的方式等等，还有今天说的静态文件的处理方式上。开发环境下静态文件都是通过Django自带的web服务器来处理的（这样会更方面）。如果把DEBUG设置成False，那么Django自带的web服务器自然不处理静态文件了，静态文件都交给nginx，apache来处理吧（这样会更高效）。
+
 > * STATICFILES_DIRS 是开发环境static资源目录，STATIC_ROOT 是生产环境static资源目录
 > * debug设置为ture时，直接启动django时会从STATICFILES_DIRS查找静态资源文件
 > * debug设置为false时，直接启动django时会从STATIC_ROOT 查找静态资源文件
